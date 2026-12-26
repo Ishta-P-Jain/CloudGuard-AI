@@ -24,7 +24,6 @@ app.add_middleware(
         "http://127.0.0.1:5173",
         "https://cloudguard-ai-three.vercel.app",
         "https://cloudguard-ai-three-fawn.vercel.app",
-        "https://cloudguard-ai.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
