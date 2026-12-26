@@ -1,6 +1,10 @@
 import boto3
+import os
 
-LOCALSTACK_ENDPOINT = "http://localhost:4566"
+LOCALSTACK_ENDPOINT = os.getenv(
+    "LOCALSTACK_ENDPOINT",
+    "http://localhost:4566"
+)
 
 session = boto3.Session(
     aws_access_key_id="test",
